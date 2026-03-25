@@ -1,6 +1,4 @@
-Andre Ballesteros
-1996680
-anballes@ucsc.edu anballes@ucsc.edu
+
 PA6
 
 Files submitted:

@@ -3,10 +3,7 @@
 // A test client for List ADT
 //-----------------------------------------------------------------------------
 /*
-List.c
-Andre Ballesteros 
-1996680 anballes@ucsc.edu
-PA6
+
 */
 #include<iostream>
 #include<string>

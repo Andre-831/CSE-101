@@ -1,8 +1,6 @@
 
 /*
 Words.c
-Andre Ballesteros 
-1996680 anballes@ucsc.edu
 PA7
 */
 #include<iostream>

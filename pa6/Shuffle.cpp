@@ -5,9 +5,7 @@
 #include <iomanip>
 #include "List.h"
 /*
-List.c
-Andre Ballesteros 
-1996680 anballes@ucsc.edu
+
 PA6
 */
 

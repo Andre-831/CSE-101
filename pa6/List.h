@@ -6,10 +6,6 @@
 // An empty list consists of the vertical cursor only, with no elements.
 //-----------------------------------------------------------------------------
 /*
-List.c
-Andre Ballesteros 
-1996680 anballes@ucsc.edu
-PA6
 */
 #include<iostream>
 #include<string>
