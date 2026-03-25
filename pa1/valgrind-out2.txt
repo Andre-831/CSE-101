@@ -1,0 +1,69 @@
+==204393== Memcheck, a memory error detector
+==204393== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==204393== Using Valgrind-3.22.0-bd4db67b1d-20231031 and LibVEX; rerun with -h for copyright info
+==204393== Command: ./Words ../cse-101-public-tests/pa1/infile2.txt outfile2.txt
+==204393== 
+--204393-- Valgrind options:
+--204393--    --leak-check=full
+--204393--    -v
+--204393-- Contents of /proc/version:
+--204393--   Linux version 6.8.0-90-generic (buildd@bos03-arm64-086) (aarch64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #91-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 18 13:53:54 UTC 2025
+--204393-- 
+--204393-- Arch and hwcaps: ARM64, LittleEndian, v8-fhm-dpbcvadp-sha3-rdm-atomics-fp16-vfp16
+--204393-- Page sizes: currently 4096, max supported 65536
+--204393-- Valgrind library directory: /usr/libexec/valgrind
+--204393-- Reading syms from /home/ubuntu/cse101/anballes/pa1/Words
+--204393-- Reading syms from /usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+--204393--   Considering /usr/lib/debug/.build-id/0b/5641a66fb60a63d55da0cb8f06b878c5b0102e.debug ..
+--204393--   .. build-id is valid
+--204393-- Reading syms from /usr/libexec/valgrind/memcheck-arm64-linux
+--204393--    object doesn't have a dynamic symbol table
+--204393-- Scheduler: using generic scheduler lock implementation.
+--204393-- Reading suppressions file: /usr/libexec/valgrind/default.supp
+==204393== embedded gdbserver: reading from /tmp/vgdb-pipe-from-vgdb-to-204393-by-ubuntu-on-???
+==204393== embedded gdbserver: writing to   /tmp/vgdb-pipe-to-vgdb-from-204393-by-ubuntu-on-???
+==204393== embedded gdbserver: shared mem   /tmp/vgdb-pipe-shared-mem-vgdb-204393-by-ubuntu-on-???
+==204393== 
+==204393== TO CONTROL THIS PROCESS USING vgdb (which you probably
+==204393== don't want to do, unless you know exactly what you're doing,
+==204393== or are doing some strange experiment):
+==204393==   /usr/bin/vgdb --pid=204393 ...command...
+==204393== 
+==204393== TO DEBUG THIS PROCESS USING GDB: start GDB like this
+==204393==   /path/to/gdb ./Words
+==204393== and then give GDB the following command
+==204393==   target remote | /usr/bin/vgdb --pid=204393
+==204393== --pid is optional if only one valgrind process is running
+==204393== 
+--204393-- REDIR: 0x401cb00 (ld-linux-aarch64.so.1:strlen) redirected to 0x580c3d5c (???)
+--204393-- REDIR: 0x401c040 (ld-linux-aarch64.so.1:strcmp) redirected to 0x580c3db0 (???)
+--204393-- REDIR: 0x401bf80 (ld-linux-aarch64.so.1:index) redirected to 0x580c3d84 (???)
+--204393-- Reading syms from /usr/libexec/valgrind/vgpreload_core-arm64-linux.so
+--204393-- Reading syms from /usr/libexec/valgrind/vgpreload_memcheck-arm64-linux.so
+--204393-- Reading syms from /usr/lib/aarch64-linux-gnu/libc.so.6
+--204393--   Considering /usr/lib/debug/.build-id/d6/c205bda1b6e91815f8fef45bdf56bc2239c37e.debug ..
+--204393--   .. build-id is valid
+--204393-- REDIR: 0x495a8d0 (libc.so.6:memchr) redirected to 0x4850710 (_vgnU_ifunc_wrapper)
+--204393-- REDIR: 0x495e120 (libc.so.6:strlen) redirected to 0x4850710 (_vgnU_ifunc_wrapper)
+--204393-- REDIR: 0x495e6c0 (libc.so.6:rindex) redirected to 0x488d470 (rindex)
+--204393-- REDIR: 0x49565b0 (libc.so.6:malloc) redirected to 0x48851d0 (malloc)
+--204393-- REDIR: 0x495ef00 (libc.so.6:strstr) redirected to 0x4893370 (strstr)
+--204393-- REDIR: 0x49579d0 (libc.so.6:calloc) redirected to 0x488c000 (calloc)
+--204393-- REDIR: 0x4961500 (libc.so.6:__GI_memchr) redirected to 0x488f2a0 (__GI_memchr)
+--204393-- REDIR: 0x4961a80 (libc.so.6:__GI_memcpy) redirected to 0x488fdb0 (__GI_memcpy)
+--204393-- REDIR: 0x495e940 (libc.so.6:strspn) redirected to 0x4893700 (strspn)
+--204393-- REDIR: 0x495d4b0 (libc.so.6:strcspn) redirected to 0x48935c4 (strcspn)
+--204393-- REDIR: 0x4963000 (libc.so.6:__strlen_asimd) redirected to 0x488dc80 (strlen)
+--204393-- REDIR: 0x495d380 (libc.so.6:strcpy) redirected to 0x488deb0 (strcpy)
+--204393-- REDIR: 0x495c380 (libc.so.6:strcmp) redirected to 0x488f004 (strcmp)
+--204393-- REDIR: 0x495c2c0 (libc.so.6:strchrnul) redirected to 0x4892a70 (strchrnul)
+--204393-- REDIR: 0x4963140 (libc.so.6:__GI_strlen) redirected to 0x488dcd0 (__GI_strlen)
+--204393-- REDIR: 0x4956eb0 (libc.so.6:free) redirected to 0x4888230 (free)
+==204393== 
+==204393== HEAP SUMMARY:
+==204393==     in use at exit: 0 bytes in 0 blocks
+==204393==   total heap usage: 26 allocs, 26 frees, 10,648 bytes allocated
+==204393== 
+==204393== All heap blocks were freed -- no leaks are possible
+==204393== 
+==204393== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

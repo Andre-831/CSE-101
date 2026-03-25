@@ -1,0 +1,70 @@
+==329667== Memcheck, a memory error detector
+==329667== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==329667== Using Valgrind-3.22.0-bd4db67b1d-20231031 and LibVEX; rerun with -h for copyright info
+==329667== Command: ./WordFrequency ../cse-101-public-tests/pa5/infile5.txt out5.txt
+==329667== 
+--329667-- Valgrind options:
+--329667--    --leak-check=full
+--329667--    -v
+--329667-- Contents of /proc/version:
+--329667--   Linux version 6.8.0-90-generic (buildd@bos03-arm64-086) (aarch64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #91-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 18 13:53:54 UTC 2025
+--329667-- 
+--329667-- Arch and hwcaps: ARM64, LittleEndian, v8-fhm-dpbcvadp-sha3-rdm-atomics-fp16-vfp16
+--329667-- Page sizes: currently 4096, max supported 65536
+--329667-- Valgrind library directory: /usr/libexec/valgrind
+--329667-- Reading syms from /home/ubuntu/cse101/anballes/pa5/WordFrequency
+--329667-- Reading syms from /usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+--329667--   Considering /usr/lib/debug/.build-id/f3/d28c5cab7887a8195f6b130d76b8faf126b168.debug ..
+--329667--   .. build-id is valid
+--329667-- Reading syms from /usr/libexec/valgrind/memcheck-arm64-linux
+--329667--    object doesn't have a dynamic symbol table
+--329667-- Scheduler: using generic scheduler lock implementation.
+--329667-- Reading suppressions file: /usr/libexec/valgrind/default.supp
+==329667== embedded gdbserver: reading from /tmp/vgdb-pipe-from-vgdb-to-329667-by-ubuntu-on-???
+==329667== embedded gdbserver: writing to   /tmp/vgdb-pipe-to-vgdb-from-329667-by-ubuntu-on-???
+==329667== embedded gdbserver: shared mem   /tmp/vgdb-pipe-shared-mem-vgdb-329667-by-ubuntu-on-???
+==329667== 
+==329667== TO CONTROL THIS PROCESS USING vgdb (which you probably
+==329667== don't want to do, unless you know exactly what you're doing,
+==329667== or are doing some strange experiment):
+==329667==   /usr/bin/vgdb --pid=329667 ...command...
+==329667== 
+==329667== TO DEBUG THIS PROCESS USING GDB: start GDB like this
+==329667==   /path/to/gdb ./WordFrequency
+==329667== and then give GDB the following command
+==329667==   target remote | /usr/bin/vgdb --pid=329667
+==329667== --pid is optional if only one valgrind process is running
+==329667== 
+--329667-- REDIR: 0x401cb00 (ld-linux-aarch64.so.1:strlen) redirected to 0x580c3d5c (???)
+--329667-- REDIR: 0x401c040 (ld-linux-aarch64.so.1:strcmp) redirected to 0x580c3db0 (???)
+--329667-- REDIR: 0x401bf80 (ld-linux-aarch64.so.1:index) redirected to 0x580c3d84 (???)
+--329667-- Reading syms from /usr/libexec/valgrind/vgpreload_core-arm64-linux.so
+--329667-- Reading syms from /usr/libexec/valgrind/vgpreload_memcheck-arm64-linux.so
+--329667-- Reading syms from /usr/lib/aarch64-linux-gnu/libc.so.6
+--329667--   Considering /usr/lib/debug/.build-id/d5/ef86dde36cbd3289566cf5098226035d76f2e1.debug ..
+--329667--   .. build-id is valid
+--329667-- REDIR: 0x495a8e0 (libc.so.6:memchr) redirected to 0x4850710 (_vgnU_ifunc_wrapper)
+--329667-- REDIR: 0x495e120 (libc.so.6:strlen) redirected to 0x4850710 (_vgnU_ifunc_wrapper)
+--329667-- REDIR: 0x495e6c0 (libc.so.6:rindex) redirected to 0x488d470 (rindex)
+--329667-- REDIR: 0x49565c0 (libc.so.6:malloc) redirected to 0x48851d0 (malloc)
+--329667-- REDIR: 0x495ef00 (libc.so.6:strstr) redirected to 0x4893370 (strstr)
+--329667-- REDIR: 0x49579e0 (libc.so.6:calloc) redirected to 0x488c000 (calloc)
+--329667-- REDIR: 0x4961500 (libc.so.6:__GI_memchr) redirected to 0x488f2a0 (__GI_memchr)
+--329667-- REDIR: 0x4961a80 (libc.so.6:__GI_memcpy) redirected to 0x488fdb0 (__GI_memcpy)
+--329667-- REDIR: 0x495e940 (libc.so.6:strspn) redirected to 0x4893700 (strspn)
+--329667-- REDIR: 0x495d4b0 (libc.so.6:strcspn) redirected to 0x48935c4 (strcspn)
+--329667-- REDIR: 0x4957170 (libc.so.6:realloc) redirected to 0x488c250 (realloc)
+--329667-- REDIR: 0x4963000 (libc.so.6:__strlen_asimd) redirected to 0x488dc80 (strlen)
+--329667-- REDIR: 0x495d380 (libc.so.6:strcpy) redirected to 0x488deb0 (strcpy)
+--329667-- REDIR: 0x4956ec0 (libc.so.6:free) redirected to 0x4888230 (free)
+--329667-- REDIR: 0x495c380 (libc.so.6:strcmp) redirected to 0x488f004 (strcmp)
+--329667-- REDIR: 0x495c2c0 (libc.so.6:strchrnul) redirected to 0x4892a70 (strchrnul)
+--329667-- REDIR: 0x4963140 (libc.so.6:__GI_strlen) redirected to 0x488dcd0 (__GI_strlen)
+==329667== 
+==329667== HEAP SUMMARY:
+==329667==     in use at exit: 0 bytes in 0 blocks
+==329667==   total heap usage: 3,841 allocs, 3,841 frees, 522,019 bytes allocated
+==329667== 
+==329667== All heap blocks were freed -- no leaks are possible
+==329667== 
+==329667== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

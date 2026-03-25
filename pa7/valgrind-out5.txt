@@ -1,0 +1,76 @@
+==506144== Memcheck, a memory error detector
+==506144== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==506144== Using Valgrind-3.22.0-bd4db67b1d-20231031 and LibVEX; rerun with -h for copyright info
+==506144== Command: ./Words ../cse-101-public-tests/pa7/infile5.txt outfile5.txt
+==506144== 
+--506144-- Valgrind options:
+--506144--    --leak-check=full
+--506144--    -v
+--506144-- Contents of /proc/version:
+--506144--   Linux version 6.8.0-90-generic (buildd@bos03-arm64-086) (aarch64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #91-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 18 13:53:54 UTC 2025
+--506144-- 
+--506144-- Arch and hwcaps: ARM64, LittleEndian, v8-fhm-dpbcvadp-sha3-rdm-atomics-fp16-vfp16
+--506144-- Page sizes: currently 4096, max supported 65536
+--506144-- Valgrind library directory: /usr/libexec/valgrind
+--506144-- Reading syms from /home/ubuntu/cse101/anballes/pa7/Words
+--506144-- Reading syms from /usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+--506144--   Considering /usr/lib/debug/.build-id/f3/d28c5cab7887a8195f6b130d76b8faf126b168.debug ..
+--506144--   .. build-id is valid
+--506144-- Reading syms from /usr/libexec/valgrind/memcheck-arm64-linux
+--506144--    object doesn't have a dynamic symbol table
+--506144-- Scheduler: using generic scheduler lock implementation.
+--506144-- Reading suppressions file: /usr/libexec/valgrind/default.supp
+==506144== embedded gdbserver: reading from /tmp/vgdb-pipe-from-vgdb-to-506144-by-ubuntu-on-???
+==506144== embedded gdbserver: writing to   /tmp/vgdb-pipe-to-vgdb-from-506144-by-ubuntu-on-???
+==506144== embedded gdbserver: shared mem   /tmp/vgdb-pipe-shared-mem-vgdb-506144-by-ubuntu-on-???
+==506144== 
+==506144== TO CONTROL THIS PROCESS USING vgdb (which you probably
+==506144== don't want to do, unless you know exactly what you're doing,
+==506144== or are doing some strange experiment):
+==506144==   /usr/bin/vgdb --pid=506144 ...command...
+==506144== 
+==506144== TO DEBUG THIS PROCESS USING GDB: start GDB like this
+==506144==   /path/to/gdb ./Words
+==506144== and then give GDB the following command
+==506144==   target remote | /usr/bin/vgdb --pid=506144
+==506144== --pid is optional if only one valgrind process is running
+==506144== 
+--506144-- REDIR: 0x401cb00 (ld-linux-aarch64.so.1:strlen) redirected to 0x580c3d5c (???)
+--506144-- REDIR: 0x401c040 (ld-linux-aarch64.so.1:strcmp) redirected to 0x580c3db0 (???)
+--506144-- REDIR: 0x401bf80 (ld-linux-aarch64.so.1:index) redirected to 0x580c3d84 (???)
+--506144-- Reading syms from /usr/libexec/valgrind/vgpreload_core-arm64-linux.so
+--506144-- Reading syms from /usr/libexec/valgrind/vgpreload_memcheck-arm64-linux.so
+--506144-- Reading syms from /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.33
+--506144-- Reading syms from /usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+--506144-- Reading syms from /usr/lib/aarch64-linux-gnu/libc.so.6
+--506144--   Considering /usr/lib/debug/.build-id/d5/ef86dde36cbd3289566cf5098226035d76f2e1.debug ..
+--506144--   .. build-id is valid
+--506144-- Reading syms from /usr/lib/aarch64-linux-gnu/libm.so.6
+--506144-- REDIR: 0x4c2a8e0 (libc.so.6:memchr) redirected to 0x4850710 (_vgnU_ifunc_wrapper)
+--506144-- REDIR: 0x4c2e120 (libc.so.6:strlen) redirected to 0x4850710 (_vgnU_ifunc_wrapper)
+--506144-- REDIR: 0x4c2e6c0 (libc.so.6:rindex) redirected to 0x488d470 (rindex)
+--506144-- REDIR: 0x4c2b480 (libc.so.6:memset) redirected to 0x4850710 (_vgnU_ifunc_wrapper)
+--506144-- REDIR: 0x4c32b80 (libc.so.6:__GI_memset) redirected to 0x4891f00 (memset)
+--506144-- REDIR: 0x4c33140 (libc.so.6:__GI_strlen) redirected to 0x488dcd0 (__GI_strlen)
+--506144-- REDIR: 0x4c2a940 (libc.so.6:bcmp) redirected to 0x48915d0 (bcmp)
+--506144-- REDIR: 0x4c2e2e4 (libc.so.6:strncmp) redirected to 0x488e550 (strncmp)
+--506144-- REDIR: 0x4c265c0 (libc.so.6:malloc) redirected to 0x48851d0 (malloc)
+--506144-- REDIR: 0x4c33000 (libc.so.6:__strlen_asimd) redirected to 0x488dc80 (strlen)
+--506144-- REDIR: 0x496afc0 (libstdc++.so.6:operator new(unsigned long)) redirected to 0x4885980 (operator new(unsigned long))
+--506144-- REDIR: 0x4c2ab10 (libc.so.6:memcpy) redirected to 0x4850710 (_vgnU_ifunc_wrapper)
+--506144-- REDIR: 0x4c31a80 (libc.so.6:__GI_memcpy) redirected to 0x488fdb0 (__GI_memcpy)
+--506144-- REDIR: 0x4c2ef00 (libc.so.6:strstr) redirected to 0x4893370 (strstr)
+--506144-- REDIR: 0x496b080 (libstdc++.so.6:operator new[](unsigned long)) redirected to 0x4886f80 (operator new[](unsigned long))
+--506144-- REDIR: 0x4c31500 (libc.so.6:__GI_memchr) redirected to 0x488f2a0 (__GI_memchr)
+--506144-- REDIR: 0x4968920 (libstdc++.so.6:operator delete(void*)) redirected to 0x4888a64 (operator delete(void*))
+--506144-- REDIR: 0x4968940 (libstdc++.so.6:operator delete(void*, unsigned long)) redirected to 0x4888ee0 (operator delete(void*, unsigned long))
+--506144-- REDIR: 0x4968980 (libstdc++.so.6:operator delete[](void*)) redirected to 0x488a754 (operator delete[](void*))
+--506144-- REDIR: 0x4c26ec0 (libc.so.6:free) redirected to 0x4888230 (free)
+==506144== 
+==506144== HEAP SUMMARY:
+==506144==     in use at exit: 0 bytes in 0 blocks
+==506144==   total heap usage: 62,402 allocs, 62,402 frees, 3,523,693 bytes allocated
+==506144== 
+==506144== All heap blocks were freed -- no leaks are possible
+==506144== 
+==506144== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
